@@ -52,6 +52,7 @@ Plugins are maintained as independent public repositories and linked here as sub
 | :--- | :--- |
 | `anp-01-timestamp` | https://github.com/krishnakanthb13/anp-01-timestamp |
 | `anp-02-metadata` | https://github.com/krishnakanthb13/anp-02-metadata |
+| `anp-06-tagger-pro` | https://github.com/krishnakanthb13/anp-06-tagger-pro |
 | `anp-09-graph-utility` | https://github.com/krishnakanthb13/anp-09-graph-utility |
 | `anp-13-header-collapse` | https://github.com/krishnakanthb13/anp-13-header-collapse |
 | `anp-15-kanban` | https://github.com/krishnakanthb13/anp-15-kanban |
@@ -70,6 +71,7 @@ git submodule update --remote --merge
 ```
 
 ### Submodule History
+- [anp-06-tagger-pro](https://github.com/krishnakanthb13/anp-06-tagger-pro) added on 01-12-2026
 - [anp-13-header-collapse](https://github.com/krishnakanthb13/anp-13-header-collapse) added on 24-11-2026
 - [anp-29-cat-facts](https://github.com/krishnakanthb13/anp-29-cat-facts) added on 23-11-2026
 - [anp-26-hemmingway](https://github.com/krishnakanthb13/anp-26-hemmingway) added on 21-09-2026

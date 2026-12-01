@@ -37,3 +37,6 @@
 [submodule "anp-13-header-collapse"]
 	path = anp-13-header-collapse
 	url = https://github.com/krishnakanthb13/anp-13-header-collapse
+[submodule "anp-06-tagger-pro"]
+	path = anp-06-tagger-pro
+	url = https://github.com/krishnakanthb13/anp-06-tagger-pro
