@@ -40,3 +40,6 @@
 [submodule "anp-06-tagger-pro"]
 	path = anp-06-tagger-pro
 	url = https://github.com/krishnakanthb13/anp-06-tagger-pro
+[submodule "anp-03-text-magiq"]
+	path = anp-03-text-magiq
+	url = https://github.com/krishnakanthb13/anp-03-text-magiq
