@@ -53,6 +53,7 @@ Plugins are maintained as independent public repositories and linked here as sub
 | `anp-01-timestamp` | https://github.com/krishnakanthb13/anp-01-timestamp |
 | `anp-02-metadata` | https://github.com/krishnakanthb13/anp-02-metadata |
 | `anp-03-text-magiq` | https://github.com/krishnakanthb13/anp-03-text-magiq |
+| `anp-05-extract-to-note` | https://github.com/krishnakanthb13/anp-05-extract-to-note |
 | `anp-06-tagger-pro` | https://github.com/krishnakanthb13/anp-06-tagger-pro |
 | `anp-09-graph-utility` | https://github.com/krishnakanthb13/anp-09-graph-utility |
 | `anp-13-header-collapse` | https://github.com/krishnakanthb13/anp-13-header-collapse |
@@ -72,6 +73,7 @@ git submodule update --remote --merge
 ```
 
 ### Submodule History
+- [anp-05-extract-to-note](https://github.com/krishnakanthb13/anp-05-extract-to-note) added on 02-12-2026
 - [anp-03-text-magiq](https://github.com/krishnakanthb13/anp-03-text-magiq) added on 02-12-2026
 - [anp-06-tagger-pro](https://github.com/krishnakanthb13/anp-06-tagger-pro) added on 01-12-2026
 - [anp-13-header-collapse](https://github.com/krishnakanthb13/anp-13-header-collapse) added on 24-11-2026
