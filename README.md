@@ -56,6 +56,7 @@ Plugins are maintained as independent public repositories and linked here as sub
 | `anp-05-extract-to-note` | https://github.com/krishnakanthb13/anp-05-extract-to-note |
 | `anp-06-tagger-pro` | https://github.com/krishnakanthb13/anp-06-tagger-pro |
 | `anp-09-graph-utility` | https://github.com/krishnakanthb13/anp-09-graph-utility |
+| `anp-12-time-progress-bar` | https://github.com/krishnakanthb13/anp-12-time-progress-bar |
 | `anp-13-header-collapse` | https://github.com/krishnakanthb13/anp-13-header-collapse |
 | `anp-15-kanban` | https://github.com/krishnakanthb13/anp-15-kanban |
 | `anp-19-dice` | https://github.com/krishnakanthb13/anp-19-dice |
@@ -73,6 +74,7 @@ git submodule update --remote --merge
 ```
 
 ### Submodule History
+- [anp-12-time-progress-bar](https://github.com/krishnakanthb13/anp-12-time-progress-bar) added on 03-12-2026
 - [anp-05-extract-to-note](https://github.com/krishnakanthb13/anp-05-extract-to-note) added on 02-12-2026
 - [anp-03-text-magiq](https://github.com/krishnakanthb13/anp-03-text-magiq) added on 02-12-2026
 - [anp-06-tagger-pro](https://github.com/krishnakanthb13/anp-06-tagger-pro) added on 01-12-2026

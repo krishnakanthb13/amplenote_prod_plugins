@@ -46,3 +46,6 @@
 [submodule "anp-05-extract-to-note"]
 	path = anp-05-extract-to-note
 	url = https://github.com/krishnakanthb13/anp-05-extract-to-note
+[submodule "anp-12-time-progress-bar"]
+	path = anp-12-time-progress-bar
+	url = https://github.com/krishnakanthb13/anp-12-time-progress-bar
