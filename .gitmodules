@@ -49,3 +49,6 @@
 [submodule "anp-12-time-progress-bar"]
 	path = anp-12-time-progress-bar
 	url = https://github.com/krishnakanthb13/anp-12-time-progress-bar
+[submodule "anp-16-daily-jots-generator"]
+	path = anp-16-daily-jots-generator
+	url = https://github.com/krishnakanthb13/anp-16-daily-jots-generator
