@@ -53,6 +53,7 @@ Plugins are maintained as independent public repositories and linked here as sub
 | `anp-01-timestamp` | https://github.com/krishnakanthb13/anp-01-timestamp |
 | `anp-02-metadata` | https://github.com/krishnakanthb13/anp-02-metadata |
 | `anp-03-text-magiq` | https://github.com/krishnakanthb13/anp-03-text-magiq |
+| `anp-04-url-search-gui` | https://github.com/krishnakanthb13/anp-04-url-search-gui |
 | `anp-05-extract-to-note` | https://github.com/krishnakanthb13/anp-05-extract-to-note |
 | `anp-06-tagger-pro` | https://github.com/krishnakanthb13/anp-06-tagger-pro |
 | `anp-09-graph-utility` | https://github.com/krishnakanthb13/anp-09-graph-utility |
@@ -75,6 +76,7 @@ git submodule update --remote --merge
 ```
 
 ### Submodule History
+- [anp-04-url-search-gui](https://github.com/krishnakanthb13/anp-04-url-search-gui) added on 04-12-2026
 - [anp-16-daily-jots-generator](https://github.com/krishnakanthb13/anp-16-daily-jots-generator) added on 03-12-2026
 - [anp-12-time-progress-bar](https://github.com/krishnakanthb13/anp-12-time-progress-bar) added on 03-12-2026
 - [anp-05-extract-to-note](https://github.com/krishnakanthb13/anp-05-extract-to-note) added on 02-12-2026

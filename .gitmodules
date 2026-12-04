@@ -52,3 +52,6 @@
 [submodule "anp-16-daily-jots-generator"]
 	path = anp-16-daily-jots-generator
 	url = https://github.com/krishnakanthb13/anp-16-daily-jots-generator
+[submodule "anp-04-url-search-gui"]
+	path = anp-04-url-search-gui
+	url = https://github.com/krishnakanthb13/anp-04-url-search-gui
