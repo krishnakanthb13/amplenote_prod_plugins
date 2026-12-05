@@ -61,6 +61,7 @@ Plugins are maintained as independent public repositories and linked here as sub
 | `anp-13-header-collapse` | https://github.com/krishnakanthb13/anp-13-header-collapse |
 | `anp-15-kanban` | https://github.com/krishnakanthb13/anp-15-kanban |
 | `anp-16-daily-jots-generator` | https://github.com/krishnakanthb13/anp-16-daily-jots-generator |
+| `anp-18-active-plugin-info` | https://github.com/krishnakanthb13/anp-18-active-plugin-info |
 | `anp-19-dice` | https://github.com/krishnakanthb13/anp-19-dice |
 | `anp-21-dice-lite` | https://github.com/krishnakanthb13/anp-21-dice-lite |
 | `anp-22-habit-streak` | https://github.com/krishnakanthb13/anp-22-habit-streak |
@@ -76,6 +77,7 @@ git submodule update --remote --merge
 ```
 
 ### Submodule History
+- [anp-18-active-plugin-info](https://github.com/krishnakanthb13/anp-18-active-plugin-info) added on 05-12-2026
 - [anp-04-url-search-gui](https://github.com/krishnakanthb13/anp-04-url-search-gui) added on 04-12-2026
 - [anp-16-daily-jots-generator](https://github.com/krishnakanthb13/anp-16-daily-jots-generator) added on 03-12-2026
 - [anp-12-time-progress-bar](https://github.com/krishnakanthb13/anp-12-time-progress-bar) added on 03-12-2026
