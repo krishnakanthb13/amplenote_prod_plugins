@@ -61,3 +61,6 @@
 [submodule "anp-30-quotes"]
 	path = anp-30-quotes
 	url = https://github.com/krishnakanthb13/anp-30-quotes
+[submodule "anp-31-affirmations"]
+	path = anp-31-affirmations
+	url = https://github.com/krishnakanthb13/anp-31-affirmations
