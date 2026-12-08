@@ -70,6 +70,7 @@ Plugins are maintained as independent public repositories and linked here as sub
 | `anp-25-zotero` | https://github.com/krishnakanthb13/anp-25-zotero |
 | `anp-26-hemmingway` | https://github.com/krishnakanthb13/anp-26-hemmingway |
 | `anp-29-cat-facts` | https://github.com/krishnakanthb13/anp-29-cat-facts |
+| `anp-30-quotes` | https://github.com/krishnakanthb13/anp-30-quotes |
 
 To pull the latest changes for **all** submodules at once:
 ```bash
@@ -77,6 +78,7 @@ git submodule update --remote --merge
 ```
 
 ### Submodule History
+- [anp-30-quotes](https://github.com/krishnakanthb13/anp-30-quotes) added on 08-12-2026
 - [anp-18-active-plugin-info](https://github.com/krishnakanthb13/anp-18-active-plugin-info) added on 05-12-2026
 - [anp-04-url-search-gui](https://github.com/krishnakanthb13/anp-04-url-search-gui) added on 04-12-2026
 - [anp-16-daily-jots-generator](https://github.com/krishnakanthb13/anp-16-daily-jots-generator) added on 03-12-2026

@@ -58,3 +58,6 @@
 [submodule "anp-18-active-plugin-info"]
 	path = anp-18-active-plugin-info
 	url = https://github.com/krishnakanthb13/anp-18-active-plugin-info
+[submodule "anp-30-quotes"]
+	path = anp-30-quotes
+	url = https://github.com/krishnakanthb13/anp-30-quotes
