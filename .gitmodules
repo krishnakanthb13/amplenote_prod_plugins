@@ -64,3 +64,6 @@
 [submodule "anp-31-affirmations"]
 	path = anp-31-affirmations
 	url = https://github.com/krishnakanthb13/anp-31-affirmations
+[submodule "anp-32-critic-reviewer"]
+	path = anp-32-critic-reviewer
+	url = https://github.com/krishnakanthb13/anp-32-critic-reviewer

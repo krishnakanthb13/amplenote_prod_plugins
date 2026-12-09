@@ -72,6 +72,7 @@ Plugins are maintained as independent public repositories and linked here as sub
 | `anp-29-cat-facts` | https://github.com/krishnakanthb13/anp-29-cat-facts |
 | `anp-30-quotes` | https://github.com/krishnakanthb13/anp-30-quotes |
 | `anp-31-affirmations` | https://github.com/krishnakanthb13/anp-31-affirmations |
+| `anp-32-critic-reviewer` | https://github.com/krishnakanthb13/anp-32-critic-reviewer |
 
 To pull the latest changes for **all** submodules at once:
 ```bash
@@ -79,6 +80,7 @@ git submodule update --remote --merge
 ```
 
 ### Submodule History
+- [anp-32-critic-reviewer](https://github.com/krishnakanthb13/anp-32-critic-reviewer) added on 09-12-2026
 - [anp-31-affirmations](https://github.com/krishnakanthb13/anp-31-affirmations) added on 08-12-2026
 - [anp-30-quotes](https://github.com/krishnakanthb13/anp-30-quotes) added on 08-12-2026
 - [anp-18-active-plugin-info](https://github.com/krishnakanthb13/anp-18-active-plugin-info) added on 05-12-2026
