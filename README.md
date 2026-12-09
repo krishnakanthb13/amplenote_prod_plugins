@@ -73,6 +73,7 @@ Plugins are maintained as independent public repositories and linked here as sub
 | `anp-30-quotes` | https://github.com/krishnakanthb13/anp-30-quotes |
 | `anp-31-affirmations` | https://github.com/krishnakanthb13/anp-31-affirmations |
 | `anp-32-critic-reviewer` | https://github.com/krishnakanthb13/anp-32-critic-reviewer |
+| `anp-33-get-advice` | https://github.com/krishnakanthb13/anp-33-get-advice |
 
 To pull the latest changes for **all** submodules at once:
 ```bash
@@ -80,6 +81,7 @@ git submodule update --remote --merge
 ```
 
 ### Submodule History
+- [anp-33-get-advice](https://github.com/krishnakanthb13/anp-33-get-advice) added on 09-12-2026
 - [anp-32-critic-reviewer](https://github.com/krishnakanthb13/anp-32-critic-reviewer) added on 09-12-2026
 - [anp-31-affirmations](https://github.com/krishnakanthb13/anp-31-affirmations) added on 08-12-2026
 - [anp-30-quotes](https://github.com/krishnakanthb13/anp-30-quotes) added on 08-12-2026

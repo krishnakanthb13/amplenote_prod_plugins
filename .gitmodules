@@ -67,3 +67,6 @@
 [submodule "anp-32-critic-reviewer"]
 	path = anp-32-critic-reviewer
 	url = https://github.com/krishnakanthb13/anp-32-critic-reviewer
+[submodule "anp-33-get-advice"]
+	path = anp-33-get-advice
+	url = https://github.com/krishnakanthb13/anp-33-get-advice
