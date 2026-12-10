@@ -73,3 +73,6 @@
 [submodule "anp-34-backlinks"]
 	path = anp-34-backlinks
 	url = https://github.com/krishnakanthb13/anp-34-backlinks
+[submodule "anp-35-mood-ratings"]
+	path = anp-35-mood-ratings
+	url = https://github.com/krishnakanthb13/anp-35-mood-ratings
