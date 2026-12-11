@@ -76,6 +76,7 @@ Plugins are maintained as independent public repositories and linked here as sub
 | `anp-33-get-advice` | https://github.com/krishnakanthb13/anp-33-get-advice |
 | `anp-34-backlinks` | https://github.com/krishnakanthb13/anp-34-backlinks |
 | `anp-35-mood-ratings` | https://github.com/krishnakanthb13/anp-35-mood-ratings |
+| `anp-36-journaling-ques` | https://github.com/krishnakanthb13/anp-36-journaling-ques |
 
 To pull the latest changes for **all** submodules at once:
 ```bash
@@ -83,6 +84,7 @@ git submodule update --remote --merge
 ```
 
 ### Submodule History
+- [anp-36-journaling-ques](https://github.com/krishnakanthb13/anp-36-journaling-ques) added on 11-12-2026
 - [anp-35-mood-ratings](https://github.com/krishnakanthb13/anp-35-mood-ratings) added on 10-12-2026
 - [anp-34-backlinks](https://github.com/krishnakanthb13/anp-34-backlinks) added on 10-12-2026
 - [anp-33-get-advice](https://github.com/krishnakanthb13/anp-33-get-advice) added on 09-12-2026

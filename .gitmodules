@@ -76,3 +76,6 @@
 [submodule "anp-35-mood-ratings"]
 	path = anp-35-mood-ratings
 	url = https://github.com/krishnakanthb13/anp-35-mood-ratings
+[submodule "anp-36-journaling-ques"]
+	path = anp-36-journaling-ques
+	url = https://github.com/krishnakanthb13/anp-36-journaling-ques
