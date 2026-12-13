@@ -79,3 +79,6 @@
 [submodule "anp-36-journaling-ques"]
 	path = anp-36-journaling-ques
 	url = https://github.com/krishnakanthb13/anp-36-journaling-ques
+[submodule "anp-10-calendar-pro"]
+	path = anp-10-calendar-pro
+	url = https://github.com/krishnakanthb13/anp-10-calendar-pro

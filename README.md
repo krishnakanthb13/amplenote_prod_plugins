@@ -57,6 +57,7 @@ Plugins are maintained as independent public repositories and linked here as sub
 | `anp-05-extract-to-note` | https://github.com/krishnakanthb13/anp-05-extract-to-note |
 | `anp-06-tagger-pro` | https://github.com/krishnakanthb13/anp-06-tagger-pro |
 | `anp-09-graph-utility` | https://github.com/krishnakanthb13/anp-09-graph-utility |
+| `anp-10-calendar-pro` | https://github.com/krishnakanthb13/anp-10-calendar-pro |
 | `anp-12-time-progress-bar` | https://github.com/krishnakanthb13/anp-12-time-progress-bar |
 | `anp-13-header-collapse` | https://github.com/krishnakanthb13/anp-13-header-collapse |
 | `anp-15-kanban` | https://github.com/krishnakanthb13/anp-15-kanban |
@@ -84,6 +85,7 @@ git submodule update --remote --merge
 ```
 
 ### Submodule History
+- [anp-10-calendar-pro](https://github.com/krishnakanthb13/anp-10-calendar-pro) added on 13-12-2026
 - [anp-36-journaling-ques](https://github.com/krishnakanthb13/anp-36-journaling-ques) added on 11-12-2026
 - [anp-35-mood-ratings](https://github.com/krishnakanthb13/anp-35-mood-ratings) added on 10-12-2026
 - [anp-34-backlinks](https://github.com/krishnakanthb13/anp-34-backlinks) added on 10-12-2026
