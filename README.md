@@ -64,6 +64,7 @@ Plugins are maintained as independent public repositories and linked here as sub
 | `anp-16-daily-jots-generator` | https://github.com/krishnakanthb13/anp-16-daily-jots-generator |
 | `anp-18-active-plugin-info` | https://github.com/krishnakanthb13/anp-18-active-plugin-info |
 | `anp-19-dice` | https://github.com/krishnakanthb13/anp-19-dice |
+| `anp-20-ytd-wrapped` | https://github.com/krishnakanthb13/anp-20-ytd-wrapped |
 | `anp-21-dice-lite` | https://github.com/krishnakanthb13/anp-21-dice-lite |
 | `anp-22-habit-streak` | https://github.com/krishnakanthb13/anp-22-habit-streak |
 | `anp-23-grammar-reviewer` | https://github.com/krishnakanthb13/anp-23-grammar-reviewer |
@@ -85,6 +86,7 @@ git submodule update --remote --merge
 ```
 
 ### Submodule History
+- [anp-20-ytd-wrapped](https://github.com/krishnakanthb13/anp-20-ytd-wrapped) added on 13-12-2026
 - [anp-10-calendar-pro](https://github.com/krishnakanthb13/anp-10-calendar-pro) added on 13-12-2026
 - [anp-36-journaling-ques](https://github.com/krishnakanthb13/anp-36-journaling-ques) added on 11-12-2026
 - [anp-35-mood-ratings](https://github.com/krishnakanthb13/anp-35-mood-ratings) added on 10-12-2026

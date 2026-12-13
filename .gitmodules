@@ -82,3 +82,6 @@
 [submodule "anp-10-calendar-pro"]
 	path = anp-10-calendar-pro
 	url = https://github.com/krishnakanthb13/anp-10-calendar-pro
+[submodule "anp-20-ytd-wrapped"]
+	path = anp-20-ytd-wrapped
+	url = https://github.com/krishnakanthb13/anp-20-ytd-wrapped
