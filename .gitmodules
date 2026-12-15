@@ -85,3 +85,6 @@
 [submodule "anp-20-ytd-wrapped"]
 	path = anp-20-ytd-wrapped
 	url = https://github.com/krishnakanthb13/anp-20-ytd-wrapped
+[submodule "anp-07-note-reviewer"]
+	path = anp-07-note-reviewer
+	url = https://github.com/krishnakanthb13/anp-07-note-reviewer
