@@ -63,6 +63,7 @@ Plugins are maintained as independent public repositories and linked here as sub
 | `anp-13-header-collapse` | https://github.com/krishnakanthb13/anp-13-header-collapse |
 | `anp-15-kanban` | https://github.com/krishnakanthb13/anp-15-kanban |
 | `anp-16-daily-jots-generator` | https://github.com/krishnakanthb13/anp-16-daily-jots-generator |
+| `anp-17-gemini-ai` | https://github.com/krishnakanthb13/anp-17-gemini-ai |
 | `anp-18-active-plugin-info` | https://github.com/krishnakanthb13/anp-18-active-plugin-info |
 | `anp-19-dice` | https://github.com/krishnakanthb13/anp-19-dice |
 | `anp-20-ytd-wrapped` | https://github.com/krishnakanthb13/anp-20-ytd-wrapped |
@@ -87,6 +88,7 @@ git submodule update --remote --merge
 ```
 
 ### Submodule History
+- [anp-17-gemini-ai](https://github.com/krishnakanthb13/anp-17-gemini-ai) added on 22-12-2026
 - [anp-07-note-reviewer](https://github.com/krishnakanthb13/anp-07-note-reviewer) added on 15-12-2026
 - [anp-20-ytd-wrapped](https://github.com/krishnakanthb13/anp-20-ytd-wrapped) added on 13-12-2026
 - [anp-10-calendar-pro](https://github.com/krishnakanthb13/anp-10-calendar-pro) added on 13-12-2026

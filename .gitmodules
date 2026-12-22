@@ -88,3 +88,6 @@
 [submodule "anp-07-note-reviewer"]
 	path = anp-07-note-reviewer
 	url = https://github.com/krishnakanthb13/anp-07-note-reviewer
+[submodule "anp-17-gemini-ai"]
+	path = anp-17-gemini-ai
+	url = https://github.com/krishnakanthb13/anp-17-gemini-ai
