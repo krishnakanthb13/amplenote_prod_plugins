@@ -91,3 +91,6 @@
 [submodule "anp-17-gemini-ai"]
 	path = anp-17-gemini-ai
 	url = https://github.com/krishnakanthb13/anp-17-gemini-ai
+[submodule "anp-08-gallery"]
+	path = anp-08-gallery
+	url = https://github.com/krishnakanthb13/anp-08-gallery

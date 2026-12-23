@@ -57,6 +57,7 @@ Plugins are maintained as independent public repositories and linked here as sub
 | `anp-05-extract-to-note` | https://github.com/krishnakanthb13/anp-05-extract-to-note |
 | `anp-06-tagger-pro` | https://github.com/krishnakanthb13/anp-06-tagger-pro |
 | `anp-07-note-reviewer` | https://github.com/krishnakanthb13/anp-07-note-reviewer |
+| `anp-08-gallery` | https://github.com/krishnakanthb13/anp-08-gallery |
 | `anp-09-graph-utility` | https://github.com/krishnakanthb13/anp-09-graph-utility |
 | `anp-10-calendar-pro` | https://github.com/krishnakanthb13/anp-10-calendar-pro |
 | `anp-12-time-progress-bar` | https://github.com/krishnakanthb13/anp-12-time-progress-bar |
@@ -88,6 +89,7 @@ git submodule update --remote --merge
 ```
 
 ### Submodule History
+- [anp-08-gallery](https://github.com/krishnakanthb13/anp-08-gallery) added on 23-12-2026
 - [anp-17-gemini-ai](https://github.com/krishnakanthb13/anp-17-gemini-ai) added on 22-12-2026
 - [anp-07-note-reviewer](https://github.com/krishnakanthb13/anp-07-note-reviewer) added on 15-12-2026
 - [anp-20-ytd-wrapped](https://github.com/krishnakanthb13/anp-20-ytd-wrapped) added on 13-12-2026
