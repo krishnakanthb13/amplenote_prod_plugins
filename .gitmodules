@@ -7,9 +7,6 @@
 [submodule "anp-21-dice-lite"]
 	path = anp-21-dice-lite
 	url = https://github.com/krishnakanthb13/anp-21-dice-lite
-[submodule "anp-02-metadata"]
-	path = anp-02-metadata
-	url = https://github.com/krishnakanthb13/anp-02-metadata
 [submodule "anp-09-graph-utility"]
 	path = anp-09-graph-utility
 	url = https://github.com/krishnakanthb13/anp-09-graph-utility
@@ -94,3 +91,6 @@
 [submodule "anp-08-gallery"]
 	path = anp-08-gallery
 	url = https://github.com/krishnakanthb13/anp-08-gallery
+[submodule "anp-02-metadata"]
+	path = anp-02-metadata
+	url = https://github.com/krishnakanthb13/anp-02-metadata
